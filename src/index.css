@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-surface-light text-ink-light antialiased transition-colors duration-500 dark:bg-surface-dark dark:text-ink-dark;
+  }
+
+  ::selection {
+    @apply bg-brand-light/20 text-ink-light dark:bg-brand-dark/25 dark:text-ink-dark;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
